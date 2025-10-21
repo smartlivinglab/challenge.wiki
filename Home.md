@@ -9,4 +9,9 @@
 09. IoT 
 10. Agriculture 
 11. Wissenschaftsportverein
+12. 3D Design
+13. Audio Engineering
+14. Video Engineering
+15. Outreach Challenge
+16.  
 
