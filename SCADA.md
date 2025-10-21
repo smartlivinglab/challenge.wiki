@@ -29,3 +29,4 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 * Invitat: **stud.ing. Radu Lupascu** (Junior SCADA Engineer), angajat in urma programului 2024-25 Career Planning 101 Workshop
 * Consultant stiintific: **prof.dr.ing Ciprian Lupu**
+* Junior Research Assistant: **stud. Alexandru Cioloaca**
