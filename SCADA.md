@@ -24,7 +24,8 @@ Laboratoarele SCADA ale Facultății de Automatică și Calculatoare, Universita
 ## Participare
 
 Pentru înscriere în program este necesară participarea la workshop-ul „Career Planning 101”, format din 4 sesiuni a câte maximum 2 ore. În cadrul acestuia, vom elabora un **plan de carieră pe 10 ani în domeniul ingineriei**. Intalnirile au loc de obicei seara, de la 18:30 sau 20:15 si dureaza maxim 1h 45 min.
-**Programul va fi stabilit impreuna in urma primei intalniri. **
 
-* Invitat: stud.ing. Radu Lupascu (Junior SCADA Engineer), angajat in urma programului 2024-25 Career Planning 101 Workshop
-* Consultant stiintific: prof.dr.ing Ciprian Lupu
+**Programul va fi stabilit impreuna in urma primei intalniri.** 
+
+* Invitat: **stud.ing. Radu Lupascu** (Junior SCADA Engineer), angajat in urma programului 2024-25 Career Planning 101 Workshop
+* Consultant stiintific: **prof.dr.ing Ciprian Lupu**
