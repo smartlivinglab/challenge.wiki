@@ -1,1 +1,1 @@
-Welcome to the challenge wiki!
+1. Automatic Control - [SCADA Challenge](https://www.github.com/banica/challenge/wiki/SCADA)
