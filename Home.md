@@ -15,4 +15,8 @@
 | 13. | Audio Engineering                    | Audio Engineering Challenge       | [https://www.github.com/banica/challenge/wiki/audio-engineering](https://www.github.com/banica/challenge/wiki/audio-engineering)             |
 | 14. | Video Engineering                    | Video Engineering Challenge       | [https://www.github.com/banica/challenge/wiki/video-engineering](https://www.github.com/banica/challenge/wiki/video-engineering)             |
 | 15. | Outreach Challenge                   | Outreach Challenge                | [https://www.github.com/banica/challenge/wiki/outreach](https://www.github.com/banica/challenge/wiki/outreach)                               |
-| 16. |                                      |                                   |                                                                                                                                              |
+| 16. | BI Challenge                    | BI Challenge                | [https://www.github.com/banica/challenge/wiki/bi](https://www.github.com/banica/challenge/wiki/bi)                               |
+| 16. | Business Apps Challenge                    | Business Apps Challenge                | [https://www.github.com/banica/challenge/wiki/apps](https://www.github.com/banica/challenge/wiki/apps)                               |
+
+
+
