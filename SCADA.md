@@ -33,8 +33,6 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 ## Orar
 
-## Orar
-
 | Tip       | Data       | Zi        | Ora    | Laborator     | Laborant                         |
 |------------|------------|-----------|--------|----------------|----------------------------------|
 | **Fizic**  | 22 Oct     | Miercuri  | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
