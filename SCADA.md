@@ -30,3 +30,16 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 * Invitat: **stud.ing. Radu Lupascu** (Junior SCADA Engineer), angajat in urma programului 2024-25 Career Planning 101 Workshop
 * Consultant stiintific: **prof.dr.ing Ciprian Lupu**
 * Junior Research Assistant: **stud. Alexandru Cioloaca**
+
+## Orar
+
+| Tip      | Data       | Zi        | Ora    | Laborator
+|-----------|------------|-----------|--------| --------|
+| **Fizic** | 22 Oct     | Miercuri  | 18:30 | ED008a |
+| **Fizic** | 24 Oct     | Vineri    | 18:30 | ED008a |
+| **Fizic** | 29 Oct     | Miercuri  | 18:30 | ED008a |
+| **Fizic** | 31 Oct     | Vineri    | 18:30 | ED008a |
+| **Online**| 22 Oct     | Miercuri  | 20:30 | Google Meet |
+| **Online**| 28 Oct     | Marți     | 20:30 | Google Meet |
+| **Online**| 29 Oct     | Miercuri  | 20:30 | Google Meet |
+| **Online**| 4 Nov*     | Marți     | 20:30 | Google Meet |
