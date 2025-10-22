@@ -33,13 +33,16 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 
 ## Orar
 
-| Tip      | Data       | Zi        | Ora    | Laborator
-|-----------|------------|-----------|--------| --------|
-| **Fizic** | 22 Oct     | Miercuri  | 18:30 | ED008a |
-| **Fizic** | 24 Oct     | Vineri    | 18:30 | ED008a |
-| **Fizic** | 29 Oct     | Miercuri  | 18:30 | ED008a |
-| **Fizic** | 31 Oct     | Vineri    | 18:30 | ED008a |
-| **Online**| 22 Oct     | Miercuri  | 20:30 | Google Meet |
-| **Online**| 28 Oct     | Marți     | 20:30 | Google Meet |
-| **Online**| 29 Oct     | Miercuri  | 20:30 | Google Meet |
-| **Online**| 4 Nov*     | Marți     | 20:30 | Google Meet |
+## Orar
+
+| Tip       | Data       | Zi        | Ora    | Laborator     | Laborant                         |
+|------------|------------|-----------|--------|----------------|----------------------------------|
+| **Fizic**  | 22 Oct     | Miercuri  | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
+| **Fizic**  | 24 Oct     | Vineri    | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
+| **Fizic**  | 29 Oct     | Miercuri  | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
+| **Fizic**  | 31 Oct     | Vineri    | 18:30 | ED008a         | drd.ing.dipl. Marian Bănică      |
+| **Online** | 22 Oct     | Miercuri  | 20:30 | Google Meet    | ing. Radu Lupascu                |
+| **Online** | 28 Oct     | Marți     | 20:30 | Google Meet    | ing. Radu Lupascu                |
+| **Online** | 29 Oct     | Miercuri  | 20:30 | Google Meet    | ing. Radu Lupascu                |
+| **Online** | 4 Nov*     | Marți     | 20:30 | Google Meet    | ing. Radu Lupascu                |
+
