@@ -44,3 +44,6 @@ Pentru înscriere în program este necesară participarea la workshop-ul „Care
 | **Online** | 29 Oct     | Miercuri  | 20:30 | Google Meet    | ing. Radu Lupascu                |
 | **Online** | 4 Nov*     | Marți     | 20:30 | Google Meet    | ing. Radu Lupascu                |
 
+# Projects
+
+1. Autonomous Agricultural Robot for Precision Seeding, Irrigation, and Crop Management (stud. Amalia Elena Marin, stud. Dalia Meshinsh, stud.Robert Untea)
